@@ -1,6 +1,6 @@
 {
  "schema": "wardley-maps-link-check/v1",
- "run_at": "2026-11-30T19:05:00Z",
+ "run_at": "2026-12-07T19:10:21Z",
  "method": "HEAD then GET, redirects followed, 20s timeout. A 401/403/429/451/999 is recorded as blocked (the host refused a robot), not as error (the link is broken). Hosts that block outright are skipped, never ok. Our own host is skipped: validate.js checks those against the files on disk.",
  "user_agent": "wardley-maps.sgit.ai link-verification (+https://wardley-maps.sgit.ai/resources/verification.html)",
  "skip_hosts": [
@@ -17,9 +17,9 @@
  ],
  "count": 198,
  "tally": {
-  "ok": 79,
+  "ok": 82,
   "blocked": 29,
-  "error": 7,
+  "error": 4,
   "self": 69,
   "skipped": 14
  },
@@ -99,7 +99,7 @@
   {
    "url": "https://blog.gardeviance.org/",
    "state": "ok",
-   "status": 200,
+   "status": 204,
    "method": "HEAD",
    "linked_from": [
     "about/licensing.html",
@@ -176,7 +176,7 @@
   {
    "url": "https://blog.gardeviance.org/2015/03/on-pioneers-settlers-town-planners-and.html",
    "state": "ok",
-   "status": 200,
+   "status": 204,
    "method": "HEAD",
    "linked_from": [
     "glossary/index.html",
@@ -252,7 +252,7 @@
   {
    "url": "https://diniscruz.blogspot.com/2018/12/3-wardley-maps-templates-im-using-to.html",
    "state": "ok",
-   "status": 200,
+   "status": 204,
    "method": "HEAD",
    "linked_from": [
     "dinis/index.html"
@@ -313,9 +313,9 @@
   },
   {
    "url": "https://github.com/OWASP/www-chapter-london/blob/master/tab_pastevents.md",
-   "state": "error",
-   "status": 503,
-   "method": "GET",
+   "state": "ok",
+   "status": 200,
+   "method": "HEAD",
    "linked_from": [
     "dinis/index.html"
    ]
@@ -399,18 +399,18 @@
   },
   {
    "url": "https://github.com/SGit-AI/SGit-AI__Website__Wardley-Maps/blob/dev/.github/workflows/deploy-pages.yml",
-   "state": "error",
-   "status": 503,
-   "method": "GET",
+   "state": "ok",
+   "status": 200,
+   "method": "HEAD",
    "linked_from": [
     "admin/index.html"
    ]
   },
   {
    "url": "https://github.com/SGit-AI/SGit-AI__Website__Wardley-Maps/blob/dev/.github/workflows/verify-links.yml",
-   "state": "error",
-   "status": 503,
-   "method": "GET",
+   "state": "ok",
+   "status": 200,
+   "method": "HEAD",
    "linked_from": [
     "admin/index.html"
    ]
